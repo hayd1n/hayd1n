@@ -58,26 +58,26 @@ Hello! I am from Taiwan and currently a student at the [National Taiwan Universi
 ## 📊 Analysis
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-98%20hrs%204%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-104%20hrs%2025%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                274 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.17 % 
-🌆 Daytime                782 commits         ███████░░░░░░░░░░░░░░░░░░   26.16 % 
-🌃 Evening                732 commits         ██████░░░░░░░░░░░░░░░░░░░   24.49 % 
-🌙 Night                  1201 commits        ██████████░░░░░░░░░░░░░░░   40.18 % 
+🌞 Morning                367 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
+🌆 Daytime                1132 commits        ████████░░░░░░░░░░░░░░░░░   32.93 % 
+🌃 Evening                738 commits         █████░░░░░░░░░░░░░░░░░░░░   21.47 % 
+🌙 Night                  1201 commits        █████████░░░░░░░░░░░░░░░░   34.93 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   277 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.27 % 
-Tuesday                  316 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
-Wednesday                666 commits         ██████░░░░░░░░░░░░░░░░░░░   22.28 % 
-Thursday                 410 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.72 % 
-Friday                   274 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.17 % 
-Saturday                 665 commits         ██████░░░░░░░░░░░░░░░░░░░   22.25 % 
-Sunday                   381 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.75 % 
+Monday                   331 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.63 % 
+Tuesday                  496 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.43 % 
+Wednesday                730 commits         █████░░░░░░░░░░░░░░░░░░░░   21.23 % 
+Thursday                 543 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
+Friday                   292 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.49 % 
+Saturday                 665 commits         █████░░░░░░░░░░░░░░░░░░░░   19.34 % 
+Sunday                   381 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.08 % 
 ```
 
 
@@ -87,53 +87,49 @@ Sunday                   381 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    2 hrs 11 mins       ███████████████████████░░   93.50 % 
-Text                     9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
+YAML                     19 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 3 mins        ██████████████████████░░░   87.70 % 
-Codex Vscode             17 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.30 % 
+Claude Code              17 mins             ██████████████████████░░░   89.79 % 
+VS Code                  1 min               ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
 
 🐱‍💻 Projects: 
-1006_行前說明會               2 hrs 9 mins        ███████████████████████░░   91.76 % 
-Unknown Project          9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
-s                        2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
-wur                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+PiliPlus-linux-arm64     19 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      2 hrs 20 mins       █████████████████████████   100.00 % 
+Mac                      19 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 12 mins (94.04%)
+⏱ AI Coding Time: 19 mins (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 412,895 Input Tokens, 44,527 Output Tokens
+🔤 49,727 Input Tokens, 11,744 Output Tokens
 
-💵 $11.70 Estimated AI Cost This Week
+💵 $0.83 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 27 AI Prompts
+🧠 1 AI Sessions, 5 AI Prompts
 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📄 Detailed Prompter — average 551 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📝 Concise Prompter — average 32 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Svelte** 
 
 ```text
-Svelte                   19 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.92 % 
-TypeScript               14 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
-Python                   12 repos            ███░░░░░░░░░░░░░░░░░░░░░░   11.32 % 
-Rust                     10 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   09.43 % 
-JavaScript               4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
+Svelte                   19 repos            █████░░░░░░░░░░░░░░░░░░░░   18.27 % 
+TypeScript               13 repos            ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+Python                   12 repos            ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
+Rust                     11 repos            ███░░░░░░░░░░░░░░░░░░░░░░   10.58 % 
+JavaScript               4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
 ```
 
 
@@ -143,7 +139,7 @@ JavaScript               4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/hayd1n/hayd1n/main/assets/bar_graph.png)
 
 
- Last Updated on 01/11/2026 01:51:13 UTC
+ Last Updated on 08/12/2026 17:50:04 UTC
 <!--END_SECTION:waka-->
 
 ![](https://komarev.com/ghpvc/?username=CRT-HAO&style=flat-square)
