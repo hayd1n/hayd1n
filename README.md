@@ -87,39 +87,44 @@ Sunday                   381 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-YAML                     19 mins             █████████████████████████   100.00 % 
+TypeScript               15 mins             ████████████████░░░░░░░░░   62.56 % 
+Other                    9 mins              █████████░░░░░░░░░░░░░░░░   37.44 % 
 
 🔥 Editors: 
-Claude Code              17 mins             ██████████████████████░░░   89.79 % 
-VS Code                  1 min               ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
+Claude Code              15 mins             ████████████████░░░░░░░░░   62.56 % 
+VS Code                  8 mins              █████████░░░░░░░░░░░░░░░░   34.58 % 
+OpenCode                 0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
 
 🐱‍💻 Projects: 
-PiliPlus-linux-arm64     19 mins             █████████████████████████   100.00 % 
+rss                      11 mins             ███████████░░░░░░░░░░░░░░   45.56 % 
+rss-reader               9 mins              █████████░░░░░░░░░░░░░░░░   37.44 % 
+types                    4 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.01 % 
 
 💻 Operating System: 
-Mac                      19 mins             █████████████████████████   100.00 % 
+Mac                      25 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 mins (100.0%)
+⏱ AI Coding Time: 25 mins (100.0%)
 
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+✍️ 1,054 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 49,727 Input Tokens, 11,744 Output Tokens
+🔤 278,054 Input Tokens, 81,615 Output Tokens
 
-💵 $0.83 Estimated AI Cost This Week
+💵 $5.88 Estimated AI Cost This Week
 
-🧠 1 AI Sessions, 5 AI Prompts
+🧠 3 AI Sessions, 5 AI Prompts
 
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     1,054 lines         █████████████████████████   100.00 % 
+Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 32 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 69 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Svelte** 
@@ -139,7 +144,7 @@ JavaScript               4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/hayd1n/hayd1n/main/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 07:28:38 UTC
+ Last Updated on 10/12/2026 11:03:12 UTC
 <!--END_SECTION:waka-->
 
 ![](https://komarev.com/ghpvc/?username=CRT-HAO&style=flat-square)
