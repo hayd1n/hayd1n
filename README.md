@@ -58,7 +58,7 @@ Hello! I am from Taiwan and currently a student at the [National Taiwan Universi
 ## 📊 Analysis
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-104%20hrs%2025%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-104%20hrs%2050%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -87,42 +87,42 @@ Sunday                   381 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-TypeScript               15 mins             ████████████████░░░░░░░░░   62.56 % 
-Other                    9 mins              █████████░░░░░░░░░░░░░░░░   37.44 % 
+Other                    18 mins             ██████████████░░░░░░░░░░░   54.10 % 
+TypeScript               15 mins             ███████████░░░░░░░░░░░░░░   45.90 % 
 
 🔥 Editors: 
-Claude Code              15 mins             ████████████████░░░░░░░░░   62.56 % 
-VS Code                  8 mins              █████████░░░░░░░░░░░░░░░░   34.58 % 
-OpenCode                 0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
+Claude Code              15 mins             ███████████░░░░░░░░░░░░░░   45.90 % 
+VS Code                  13 mins             ██████████░░░░░░░░░░░░░░░   40.06 % 
+OpenCode                 4 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.03 % 
 
 🐱‍💻 Projects: 
-rss                      11 mins             ███████████░░░░░░░░░░░░░░   45.56 % 
-rss-reader               9 mins              █████████░░░░░░░░░░░░░░░░   37.44 % 
-types                    4 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.01 % 
+rss-reader               18 mins             ██████████████░░░░░░░░░░░   54.10 % 
+rss                      11 mins             ████████░░░░░░░░░░░░░░░░░   33.43 % 
+types                    4 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.48 % 
 
 💻 Operating System: 
-Mac                      25 mins             █████████████████████████   100.00 % 
+Mac                      34 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 25 mins (100.0%)
+⏱ AI Coding Time: 34 mins (100.0%)
 
 ✍️ 1,054 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 278,054 Input Tokens, 81,615 Output Tokens
+🔤 320,321 Input Tokens, 96,048 Output Tokens
 
-💵 $5.88 Estimated AI Cost This Week
+💵 $6.00 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 5 AI Prompts
+🧠 4 AI Sessions, 6 AI Prompts
 
 Opus                     1,054 lines         █████████████████████████   100.00 % 
 Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 69 characters per prompt
+📝 Concise Prompter — average 64 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -144,7 +144,7 @@ JavaScript               4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/hayd1n/hayd1n/main/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 11:03:12 UTC
+ Last Updated on 11/12/2026 11:56:24 UTC
 <!--END_SECTION:waka-->
 
 ![](https://komarev.com/ghpvc/?username=CRT-HAO&style=flat-square)
