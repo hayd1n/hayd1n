@@ -58,7 +58,7 @@ Hello! I am from Taiwan and currently a student at the [National Taiwan Universi
 ## 📊 Analysis
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-104%20hrs%2050%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-104%20hrs%2059%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -87,44 +87,53 @@ Sunday                   381 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    18 mins             ██████████████░░░░░░░░░░░   54.10 % 
-TypeScript               15 mins             ███████████░░░░░░░░░░░░░░   45.90 % 
+Other                    18 mins             ████████░░░░░░░░░░░░░░░░░   33.07 % 
+TypeScript               15 mins             ███████░░░░░░░░░░░░░░░░░░   28.07 % 
+YAML                     13 mins             ██████░░░░░░░░░░░░░░░░░░░   23.85 % 
+TOML                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.55 % 
+Rust                     2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
 
 🔥 Editors: 
-Claude Code              15 mins             ███████████░░░░░░░░░░░░░░   45.90 % 
-VS Code                  13 mins             ██████████░░░░░░░░░░░░░░░   40.06 % 
-OpenCode                 4 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.03 % 
+VS Code                  24 mins             ███████████░░░░░░░░░░░░░░   43.03 % 
+Claude Code              15 mins             ███████░░░░░░░░░░░░░░░░░░   28.07 % 
+Copilot CLI              11 mins             █████░░░░░░░░░░░░░░░░░░░░   20.33 % 
+OpenCode                 4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 % 
+Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-rss-reader               18 mins             ██████████████░░░░░░░░░░░   54.10 % 
-rss                      11 mins             ████████░░░░░░░░░░░░░░░░░   33.43 % 
-types                    4 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.48 % 
+auditlens                22 mins             ██████████░░░░░░░░░░░░░░░   38.86 % 
+rss-reader               18 mins             ████████░░░░░░░░░░░░░░░░░   33.07 % 
+rss                      11 mins             █████░░░░░░░░░░░░░░░░░░░░   20.44 % 
+types                    4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.63 % 
 
 💻 Operating System: 
-Mac                      34 mins             █████████████████████████   100.00 % 
+Mac                      34 mins             ███████████████░░░░░░░░░░   61.14 % 
+Linux                    22 mins             ██████████░░░░░░░░░░░░░░░   38.86 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 34 mins (100.0%)
+⏱ AI Coding Time: 46 mins (82.52%)
 
-✍️ 1,054 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,054 lines written by AI, 19 lines written by hand (98.23% AI-written)
 
-🔤 320,321 Input Tokens, 96,048 Output Tokens
+🔤 359,492 Input Tokens, 97,034 Output Tokens
 
-💵 $6.00 Estimated AI Cost This Week
+💵 $6.11 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 6 AI Prompts
+🧠 7 AI Sessions, 9 AI Prompts
 
 Opus                     1,054 lines         █████████████████████████   100.00 % 
 Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 64 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🤖 AI-Driven — 98.23% of written lines came from AI
+📚 Verbose Prompter — average 3,456 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🚀 High AI Trust — 1.77% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Svelte** 
@@ -144,7 +153,7 @@ JavaScript               4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/hayd1n/hayd1n/main/assets/bar_graph.png)
 
 
- Last Updated on 11/12/2026 11:56:24 UTC
+ Last Updated on 12/12/2026 12:08:17 UTC
 <!--END_SECTION:waka-->
 
 ![](https://komarev.com/ghpvc/?username=CRT-HAO&style=flat-square)
