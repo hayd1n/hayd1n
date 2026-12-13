@@ -58,7 +58,7 @@ Hello! I am from Taiwan and currently a student at the [National Taiwan Universi
 ## 📊 Analysis
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-104%20hrs%2059%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-105%20hrs%2012%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -87,53 +87,54 @@ Sunday                   381 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    18 mins             ████████░░░░░░░░░░░░░░░░░   33.07 % 
-TypeScript               15 mins             ███████░░░░░░░░░░░░░░░░░░   28.07 % 
-YAML                     13 mins             ██████░░░░░░░░░░░░░░░░░░░   23.85 % 
-TOML                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.55 % 
-Rust                     2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
+Rust                     2 hrs 16 mins       ██████████████░░░░░░░░░░░   54.23 % 
+YAML                     40 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.26 % 
+TOML                     23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.25 % 
+Other                    19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 % 
+TypeScript               15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.32 % 
 
 🔥 Editors: 
-VS Code                  24 mins             ███████████░░░░░░░░░░░░░░   43.03 % 
-Claude Code              15 mins             ███████░░░░░░░░░░░░░░░░░░   28.07 % 
-Copilot CLI              11 mins             █████░░░░░░░░░░░░░░░░░░░░   20.33 % 
-OpenCode                 4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 % 
+Claude Code              2 hrs 58 mins       ██████████████████░░░░░░░   71.13 % 
+VS Code                  56 mins             ██████░░░░░░░░░░░░░░░░░░░   22.36 % 
+Copilot CLI              11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
+OpenCode                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
 Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-auditlens                22 mins             ██████████░░░░░░░░░░░░░░░   38.86 % 
-rss-reader               18 mins             ████████░░░░░░░░░░░░░░░░░   33.07 % 
-rss                      11 mins             █████░░░░░░░░░░░░░░░░░░░░   20.44 % 
-types                    4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.63 % 
+audilens                 3 hrs 7 mins        ███████████████████░░░░░░   74.47 % 
+auditlens                22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.75 % 
+rss-reader               18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.45 % 
+rss                      11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.60 % 
+Unknown Project          7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
 
 💻 Operating System: 
-Mac                      34 mins             ███████████████░░░░░░░░░░   61.14 % 
-Linux                    22 mins             ██████████░░░░░░░░░░░░░░░   38.86 % 
+Mac                      3 hrs 49 mins       ███████████████████████░░   91.25 % 
+Linux                    22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.75 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 46 mins (82.52%)
+⏱ AI Coding Time: 3 hrs 33 mins (84.9%)
 
-✍️ 1,054 lines written by AI, 19 lines written by hand (98.23% AI-written)
+✍️ 3,444 lines written by AI, 59 lines written by hand (98.32% AI-written)
 
-🔤 359,492 Input Tokens, 97,034 Output Tokens
+🔤 970,386 Input Tokens, 354,492 Output Tokens
 
-💵 $6.11 Estimated AI Cost This Week
+💵 $44.39 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 9 AI Prompts
+🧠 9 AI Sessions, 55 AI Prompts
 
-Opus                     1,054 lines         █████████████████████████   100.00 % 
+Opus                     3,555 lines         █████████████████████████   100.00 % 
 Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.23% of written lines came from AI
-📚 Verbose Prompter — average 3,456 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 1.77% of changed lines were hand-edited
+🤖 AI-Driven — 98.32% of written lines came from AI
+📄 Detailed Prompter — average 607 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 4.23% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Svelte** 
@@ -153,7 +154,7 @@ JavaScript               4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/hayd1n/hayd1n/main/assets/bar_graph.png)
 
 
- Last Updated on 12/12/2026 12:08:17 UTC
+ Last Updated on 13/12/2026 09:55:28 UTC
 <!--END_SECTION:waka-->
 
 ![](https://komarev.com/ghpvc/?username=CRT-HAO&style=flat-square)
