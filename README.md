@@ -87,50 +87,44 @@ Sunday                   381 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Rust                     2 hrs 16 mins       ███████████████░░░░░░░░░░   61.56 % 
-YAML                     41 mins             █████░░░░░░░░░░░░░░░░░░░░   18.61 % 
-TOML                     23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
-Markdown                 14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.59 % 
-Other                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.43 % 
+Rust                     2 hrs 14 mins       █████████████████░░░░░░░░   67.29 % 
+YAML                     27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.75 % 
+TOML                     18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.25 % 
+Markdown                 13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 % 
+Other                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 43 mins       ██████████████████░░░░░░░   73.72 % 
-VS Code                  46 mins             █████░░░░░░░░░░░░░░░░░░░░   21.08 % 
-Copilot CLI              11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
-Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Claude Code              2 hrs 43 mins       ████████████████████░░░░░   81.87 % 
+VS Code                  36 mins             █████░░░░░░░░░░░░░░░░░░░░   18.13 % 
 
 🐱‍💻 Projects: 
-audilens                 3 hrs 7 mins        █████████████████████░░░░   84.70 % 
-auditlens                22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
-Unknown Project          11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
+audilens                 3 hrs 7 mins        ████████████████████████░   94.07 % 
+Unknown Project          11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.93 % 
 
 💻 Operating System: 
-Mac                      3 hrs 19 mins       ███████████████████████░░   90.04 % 
-Linux                    22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
+Mac                      3 hrs 19 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 58 mins (80.9%)
+⏱ AI Coding Time: 2 hrs 46 mins (83.76%)
 
-✍️ 2,390 lines written by AI, 59 lines written by hand (97.59% AI-written)
+✍️ 2,390 lines written by AI, 40 lines written by hand (98.35% AI-written)
 
-🔤 650,065 Input Tokens, 258,444 Output Tokens
+🔤 610,894 Input Tokens, 257,458 Output Tokens
 
-💵 $38.39 Estimated AI Cost This Week
+💵 $38.28 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 49 AI Prompts
+🧠 2 AI Sessions, 46 AI Prompts
 
 Opus                     2,501 lines         █████████████████████████   100.00 % 
-Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.59% of written lines came from AI
-📄 Detailed Prompter — average 674 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 6.05% of changed lines were hand-edited
+🤖 AI-Driven — 98.35% of written lines came from AI
+📝 Concise Prompter — average 50 characters per prompt
+🔁 Iterative Prompter — average 23 prompts per session
+🚀 High AI Trust — 5.23% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Svelte** 
@@ -150,7 +144,7 @@ JavaScript               4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/hayd1n/hayd1n/main/assets/bar_graph.png)
 
 
- Last Updated on 18/12/2026 01:57:36 UTC
+ Last Updated on 19/12/2026 01:53:59 UTC
 <!--END_SECTION:waka-->
 
 ![](https://komarev.com/ghpvc/?username=CRT-HAO&style=flat-square)
