@@ -58,26 +58,26 @@ Hello! I am from Taiwan and currently a student at the [National Taiwan Universi
 ## 📊 Analysis
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-107%20hrs%2058%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-114%20hrs%2031%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                367 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.62 % 
-🌆 Daytime                1135 commits        ████████░░░░░░░░░░░░░░░░░   32.85 % 
-🌃 Evening                752 commits         █████░░░░░░░░░░░░░░░░░░░░   21.77 % 
-🌙 Night                  1201 commits        █████████░░░░░░░░░░░░░░░░   34.76 % 
+🌞 Morning                367 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
+🌆 Daytime                1139 commits        ████████░░░░░░░░░░░░░░░░░   32.92 % 
+🌃 Evening                753 commits         █████░░░░░░░░░░░░░░░░░░░░   21.76 % 
+🌙 Night                  1201 commits        █████████░░░░░░░░░░░░░░░░   34.71 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   331 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 % 
-Tuesday                  496 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
-Wednesday                730 commits         █████░░░░░░░░░░░░░░░░░░░░   21.13 % 
-Thursday                 543 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
-Friday                   292 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
-Saturday                 682 commits         █████░░░░░░░░░░░░░░░░░░░░   19.74 % 
-Sunday                   381 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.03 % 
+Monday                   331 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.57 % 
+Tuesday                  496 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.34 % 
+Wednesday                730 commits         █████░░░░░░░░░░░░░░░░░░░░   21.10 % 
+Thursday                 543 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
+Friday                   292 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 % 
+Saturday                 682 commits         █████░░░░░░░░░░░░░░░░░░░░   19.71 % 
+Sunday                   386 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.16 % 
 ```
 
 
@@ -87,40 +87,40 @@ Sunday                   381 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Markdown                 1 hr 52 mins        ███████░░░░░░░░░░░░░░░░░░   26.34 % 
-Python                   1 hr 29 mins        █████░░░░░░░░░░░░░░░░░░░░   21.06 % 
-Git Config               57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
-Svelte                   51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
-JavaScript               45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
+Markdown                 1 hr 52 mins        ███████░░░░░░░░░░░░░░░░░░   26.16 % 
+Python                   1 hr 29 mins        █████░░░░░░░░░░░░░░░░░░░░   20.91 % 
+Git Config               57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
+Svelte                   51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.08 % 
+JavaScript               45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.49 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 48 mins       █████████████░░░░░░░░░░░░   53.53 % 
-VS Code                  1 hr 59 mins        ███████░░░░░░░░░░░░░░░░░░   28.06 % 
-Codex Vscode             1 hr 18 mins        █████░░░░░░░░░░░░░░░░░░░░   18.41 % 
+Claude Code              3 hrs 48 mins       █████████████░░░░░░░░░░░░   53.16 % 
+VS Code                  2 hrs 2 mins        ███████░░░░░░░░░░░░░░░░░░   28.55 % 
+Codex Vscode             1 hr 18 mins        █████░░░░░░░░░░░░░░░░░░░░   18.29 % 
 
 🐱‍💻 Projects: 
-auto-apollo              3 hrs 40 mins       █████████████░░░░░░░░░░░░   51.64 % 
-rea-apollo               3 hrs 3 mins        ███████████░░░░░░░░░░░░░░   43.04 % 
-scratch-2026-12-18-fa3d7e13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
-source                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
-Unknown Project          4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.00 % 
+auto-apollo              3 hrs 42 mins       █████████████░░░░░░░░░░░░   51.97 % 
+rea-apollo               3 hrs 3 mins        ███████████░░░░░░░░░░░░░░   42.75 % 
+scratch-2026-12-18-fa3d7e13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.22 % 
+source                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
+Unknown Project          4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
 
 💻 Operating System: 
-Mac                      7 hrs 6 mins        █████████████████████████   100.00 % 
+Mac                      7 hrs 9 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 32 mins (92.12%)
+⏱ AI Coding Time: 6 hrs 35 mins (92.17%)
 
 ✍️ 1,541 lines written by AI, 15 lines written by hand (99.04% AI-written)
 
-🔤 2,049,749 Input Tokens, 560,514 Output Tokens
+🔤 3,146,945 Input Tokens, 769,636 Output Tokens
 
-💵 $79.76 Estimated AI Cost This Week
+💵 $121.12 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 80 AI Prompts
+🧠 12 AI Sessions, 82 AI Prompts
 
 Opus                     1,624 lines         █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -128,7 +128,7 @@ GPT                      0 lines             ░░░░░░░░░░░�
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.04% of written lines came from AI
 📄 Detailed Prompter — average 892 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
+🔁 Iterative Prompter — average 7 prompts per session
 🚀 High AI Trust — 1.58% of changed lines were hand-edited
 ```
 
@@ -149,7 +149,7 @@ JavaScript               4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/hayd1n/hayd1n/main/assets/bar_graph.png)
 
 
- Last Updated on 20/12/2026 01:41:15 UTC
+ Last Updated on 21/12/2026 01:49:48 UTC
 <!--END_SECTION:waka-->
 
 ![](https://komarev.com/ghpvc/?username=CRT-HAO&style=flat-square)
