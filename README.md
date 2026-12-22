@@ -58,7 +58,7 @@ Hello! I am from Taiwan and currently a student at the [National Taiwan Universi
 ## 📊 Analysis
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-114%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-114%20hrs%2034%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -87,32 +87,32 @@ Sunday                   386 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Markdown                 1 hr 52 mins        ███████░░░░░░░░░░░░░░░░░░   26.16 % 
-Python                   1 hr 29 mins        █████░░░░░░░░░░░░░░░░░░░░   20.91 % 
-Git Config               57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
-Svelte                   51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.08 % 
-JavaScript               45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.49 % 
+Markdown                 1 hr 52 mins        ███████░░░░░░░░░░░░░░░░░░   26.42 % 
+Python                   1 hr 29 mins        █████░░░░░░░░░░░░░░░░░░░░   21.12 % 
+Git Config               57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.62 % 
+Svelte                   51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
+JavaScript               45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.60 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 48 mins       █████████████░░░░░░░░░░░░   53.16 % 
-VS Code                  2 hrs 2 mins        ███████░░░░░░░░░░░░░░░░░░   28.55 % 
-Codex Vscode             1 hr 18 mins        █████░░░░░░░░░░░░░░░░░░░░   18.29 % 
+Claude Code              3 hrs 48 mins       █████████████░░░░░░░░░░░░   53.69 % 
+VS Code                  1 hr 58 mins        ███████░░░░░░░░░░░░░░░░░░   27.83 % 
+Codex Vscode             1 hr 18 mins        █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
 
 🐱‍💻 Projects: 
-auto-apollo              3 hrs 42 mins       █████████████░░░░░░░░░░░░   51.97 % 
-rea-apollo               3 hrs 3 mins        ███████████░░░░░░░░░░░░░░   42.75 % 
-scratch-2026-12-18-fa3d7e13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.22 % 
-source                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
-Unknown Project          4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
+auto-apollo              3 hrs 42 mins       █████████████░░░░░░░░░░░░   52.49 % 
+rea-apollo               3 hrs 3 mins        ███████████░░░░░░░░░░░░░░   43.18 % 
+scratch-2026-12-18-fa3d7e13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
+source                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
+auto-apollo-2            0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 💻 Operating System: 
-Mac                      7 hrs 9 mins        █████████████████████████   100.00 % 
+Mac                      7 hrs 4 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 35 mins (92.17%)
+⏱ AI Coding Time: 6 hrs 35 mins (93.1%)
 
 ✍️ 1,541 lines written by AI, 15 lines written by hand (99.04% AI-written)
 
@@ -149,7 +149,7 @@ JavaScript               4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/hayd1n/hayd1n/main/assets/bar_graph.png)
 
 
- Last Updated on 21/12/2026 01:49:48 UTC
+ Last Updated on 22/12/2026 03:42:20 UTC
 <!--END_SECTION:waka-->
 
 ![](https://komarev.com/ghpvc/?username=CRT-HAO&style=flat-square)
