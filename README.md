@@ -87,49 +87,49 @@ Sunday                   386 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Markdown                 1 hr 52 mins        ███████░░░░░░░░░░░░░░░░░░   26.42 % 
-Python                   1 hr 29 mins        █████░░░░░░░░░░░░░░░░░░░░   21.12 % 
-Git Config               57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.62 % 
-Svelte                   51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
-JavaScript               45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.60 % 
+Markdown                 1 hr 52 mins        ███████░░░░░░░░░░░░░░░░░░   26.39 % 
+Python                   1 hr 29 mins        █████░░░░░░░░░░░░░░░░░░░░   21.10 % 
+Git Config               57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
+Svelte                   51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
+JavaScript               45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.59 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 48 mins       █████████████░░░░░░░░░░░░   53.69 % 
-VS Code                  1 hr 58 mins        ███████░░░░░░░░░░░░░░░░░░   27.83 % 
-Codex Vscode             1 hr 18 mins        █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
+Claude Code              3 hrs 48 mins       █████████████░░░░░░░░░░░░   53.71 % 
+VS Code                  1 hr 58 mins        ███████░░░░░░░░░░░░░░░░░░   27.84 % 
+Codex Vscode             1 hr 18 mins        █████░░░░░░░░░░░░░░░░░░░░   18.45 % 
 
 🐱‍💻 Projects: 
-auto-apollo              3 hrs 42 mins       █████████████░░░░░░░░░░░░   52.49 % 
-rea-apollo               3 hrs 3 mins        ███████████░░░░░░░░░░░░░░   43.18 % 
+auto-apollo              3 hrs 43 mins       █████████████░░░░░░░░░░░░   52.54 % 
+rea-apollo               3 hrs 3 mins        ███████████░░░░░░░░░░░░░░   43.12 % 
 scratch-2026-12-18-fa3d7e13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
 source                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
 auto-apollo-2            0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 💻 Operating System: 
-Mac                      7 hrs 4 mins        █████████████████████████   100.00 % 
+Mac                      7 hrs 5 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 35 mins (93.1%)
+⏱ AI Coding Time: 6 hrs 35 mins (93.07%)
 
-✍️ 1,541 lines written by AI, 15 lines written by hand (99.04% AI-written)
+✍️ 1,541 lines written by AI, 16 lines written by hand (98.97% AI-written)
 
-🔤 3,146,945 Input Tokens, 769,636 Output Tokens
+🔤 3,150,684 Input Tokens, 771,707 Output Tokens
 
-💵 $121.12 Estimated AI Cost This Week
+💵 $121.35 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 82 AI Prompts
+🧠 12 AI Sessions, 83 AI Prompts
 
 Opus                     1,624 lines         █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.04% of written lines came from AI
-📄 Detailed Prompter — average 892 characters per prompt
+🤖 AI-Driven — 98.97% of written lines came from AI
+📄 Detailed Prompter — average 882 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 1.58% of changed lines were hand-edited
+🚀 High AI Trust — 1.75% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Svelte** 
@@ -149,7 +149,7 @@ JavaScript               4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/hayd1n/hayd1n/main/assets/bar_graph.png)
 
 
- Last Updated on 24/12/2026 03:02:37 UTC
+ Last Updated on 25/12/2026 02:55:26 UTC
 <!--END_SECTION:waka-->
 
 ![](https://komarev.com/ghpvc/?username=CRT-HAO&style=flat-square)
