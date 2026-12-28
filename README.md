@@ -87,39 +87,50 @@ Sunday                   386 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    2 mins              █████████████████████████   100.00 % 
+Other                    3 hrs 40 mins       ███████████████████░░░░░░   75.45 % 
+Markdown                 49 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.04 % 
+Python                   22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.51 % 
 
 🔥 Editors: 
-VS Code                  2 mins              █████████████████████████   100.00 % 
+Opencode Cli             3 hrs 27 mins       ██████████████████░░░░░░░   70.80 % 
+Claude Code              49 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.04 % 
+Codex Vscode             24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
+VS Code                  11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.96 % 
 
 🐱‍💻 Projects: 
-auto-apollo              2 mins              █████████████████████████   100.00 % 
+fortigate-vm-crack-2     3 hrs 27 mins       ██████████████████░░░░░░░   71.00 % 
+scratch-2026-12-23-bdd57a46 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.83 % 
+https-chatgpt-com-share-622 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.51 % 
+fortigate-vm-crack-3     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 % 
+editor                   3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
 
 💻 Operating System: 
-Mac                      2 mins              █████████████████████████   100.00 % 
+Mac                      4 hrs 52 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 mins (100.0%)
+⏱ AI Coding Time: 4 hrs 52 mins (100.0%)
 
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+✍️ 420 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 1,097,196 Input Tokens, 209,122 Output Tokens
+🔤 3,122,492 Input Tokens, 1,022,944 Output Tokens
 
-💵 $42.31 Estimated AI Cost This Week
+💵 $618.73 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 2 AI Prompts
+🧠 7 AI Sessions, 28 AI Prompts
 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     261 lines           ████████████████░░░░░░░░░   62.14 % 
+GPT                      159 lines           █████████░░░░░░░░░░░░░░░░   37.86 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📄 Detailed Prompter — average 920 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+🤖 AI-Driven — 100.0% of written lines came from AI
+📄 Detailed Prompter — average 680 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Svelte** 
@@ -139,7 +150,7 @@ JavaScript               4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/hayd1n/hayd1n/main/assets/bar_graph.png)
 
 
- Last Updated on 27/12/2026 02:14:34 UTC
+ Last Updated on 28/12/2026 02:39:53 UTC
 <!--END_SECTION:waka-->
 
 ![](https://komarev.com/ghpvc/?username=CRT-HAO&style=flat-square)
