@@ -58,7 +58,7 @@ Hello! I am from Taiwan and currently a student at the [National Taiwan Universi
 ## 📊 Analysis
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-118%20hrs%2037%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-118%20hrs%2040%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -87,48 +87,47 @@ Sunday                   386 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    3 hrs 44 mins       ███████████████████░░░░░░   75.71 % 
-Markdown                 49 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.86 % 
-Python                   22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.43 % 
+Other                    3 hrs 44 mins       ███████████████████████░░   91.06 % 
+Python                   22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
 
 🔥 Editors: 
-Opencode Cli             3 hrs 27 mins       ██████████████████░░░░░░░   70.06 % 
-Claude Code              52 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.91 % 
-Codex Vscode             24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
-VS Code                  11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
+Opencode Cli             3 hrs 27 mins       █████████████████████░░░░   84.27 % 
+Codex Vscode             24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
+VS Code                  11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
+Claude Code              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
 
 🐱‍💻 Projects: 
-fortigate-vm-crack-2     3 hrs 27 mins       ██████████████████░░░░░░░   70.26 % 
-scratch-2026-12-23-bdd57a46 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
-https-chatgpt-com-share-622 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.43 % 
-fortigate-vm-crack-3     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
-editor                   3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
+fortigate-vm-crack-2     3 hrs 27 mins       █████████████████████░░░░   84.50 % 
+https-chatgpt-com-share-622 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
+fortigate-vm-crack-3     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.83 % 
+AIPS Demo Backups        3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+hao                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
 
 💻 Operating System: 
-Mac                      4 hrs 55 mins       █████████████████████████   100.00 % 
+Mac                      4 hrs 6 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 55 mins (100.0%)
+⏱ AI Coding Time: 4 hrs 6 mins (100.0%)
 
-✍️ 420 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 159 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 3,219,548 Input Tokens, 1,036,811 Output Tokens
+🔤 2,616,392 Input Tokens, 847,841 Output Tokens
 
-💵 $619.66 Estimated AI Cost This Week
+💵 $609.49 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 30 AI Prompts
+🧠 7 AI Sessions, 25 AI Prompts
 
-Opus                     261 lines           ████████████████░░░░░░░░░   62.14 % 
-GPT                      159 lines           █████████░░░░░░░░░░░░░░░░   37.86 % 
+GPT                      159 lines           █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 640 characters per prompt
+📝 Concise Prompter — average 104 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -150,7 +149,7 @@ JavaScript               4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/hayd1n/hayd1n/main/assets/bar_graph.png)
 
 
- Last Updated on 30/12/2026 03:16:27 UTC
+ Last Updated on 31/12/2026 03:24:53 UTC
 <!--END_SECTION:waka-->
 
 ![](https://komarev.com/ghpvc/?username=CRT-HAO&style=flat-square)
