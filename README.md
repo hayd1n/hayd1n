@@ -63,21 +63,21 @@ Hello! I am from Taiwan and currently a student at the [National Taiwan Universi
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                367 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
-🌆 Daytime                1139 commits        ████████░░░░░░░░░░░░░░░░░   32.92 % 
-🌃 Evening                753 commits         █████░░░░░░░░░░░░░░░░░░░░   21.76 % 
-🌙 Night                  1201 commits        █████████░░░░░░░░░░░░░░░░   34.71 % 
+🌞 Morning                374 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.55 % 
+🌆 Daytime                1200 commits        ████████░░░░░░░░░░░░░░░░░   33.85 % 
+🌃 Evening                770 commits         █████░░░░░░░░░░░░░░░░░░░░   21.72 % 
+🌙 Night                  1201 commits        ████████░░░░░░░░░░░░░░░░░   33.88 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   331 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.57 % 
-Tuesday                  496 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.34 % 
-Wednesday                730 commits         █████░░░░░░░░░░░░░░░░░░░░   21.10 % 
-Thursday                 543 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
-Friday                   292 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 % 
-Saturday                 682 commits         █████░░░░░░░░░░░░░░░░░░░░   19.71 % 
-Sunday                   386 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.16 % 
+Monday                   331 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.34 % 
+Tuesday                  496 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.99 % 
+Wednesday                730 commits         █████░░░░░░░░░░░░░░░░░░░░   20.59 % 
+Thursday                 628 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.72 % 
+Friday                   292 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
+Saturday                 682 commits         █████░░░░░░░░░░░░░░░░░░░░   19.24 % 
+Sunday                   386 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.89 % 
 ```
 
 
@@ -87,59 +87,62 @@ Sunday                   386 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    3 hrs 44 mins       ███████████████████████░░   91.06 % 
-Python                   22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
+Other                    3 hrs 44 mins       ███████████████░░░░░░░░░░   60.58 % 
+TypeScript               1 hr 6 mins         ████░░░░░░░░░░░░░░░░░░░░░   17.98 % 
+Markdown                 30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.16 % 
+Python                   22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.93 % 
+Svelte                   17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
 
 🔥 Editors: 
-Opencode Cli             3 hrs 27 mins       █████████████████████░░░░   84.27 % 
-Codex Vscode             24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
-VS Code                  11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
-Claude Code              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+Opencode Cli             3 hrs 27 mins       ██████████████░░░░░░░░░░░   55.91 % 
+Claude Code              2 hrs 5 mins        ████████░░░░░░░░░░░░░░░░░   33.73 % 
+Codex Vscode             24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.48 % 
+VS Code                  14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
 
 🐱‍💻 Projects: 
-fortigate-vm-crack-2     3 hrs 27 mins       █████████████████████░░░░   84.50 % 
-https-chatgpt-com-share-622 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
-fortigate-vm-crack-3     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.83 % 
-AIPS Demo Backups        3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
-hao                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
+fortigate-vm-crack-2     3 hrs 27 mins       ██████████████░░░░░░░░░░░   56.07 % 
+taiwan-amateur-operator-l2 hrs 4 mins        ████████░░░░░░░░░░░░░░░░░   33.65 % 
+https-chatgpt-com-share-622 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.93 % 
+fortigate-vm-crack-3     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
+AIPS Demo Backups        3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
 
 💻 Operating System: 
-Mac                      4 hrs 6 mins        █████████████████████████   100.00 % 
+Mac                      6 hrs 10 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 6 mins (100.0%)
+⏱ AI Coding Time: 6 hrs 8 mins (99.33%)
 
-✍️ 159 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,501 lines written by AI, 4 lines written by hand (99.73% AI-written)
 
-🔤 2,616,392 Input Tokens, 847,841 Output Tokens
+🔤 3,237,281 Input Tokens, 1,060,417 Output Tokens
 
-💵 $609.49 Estimated AI Cost This Week
+💵 $622.28 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 25 AI Prompts
+🧠 8 AI Sessions, 44 AI Prompts
 
-GPT                      159 lines           █████████████████████████   100.00 % 
+Opus                     1,473 lines         ███████████████████████░░   90.26 % 
+GPT                      159 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 104 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🤖 AI-Driven — 99.73% of written lines came from AI
+📄 Detailed Prompter — average 523 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 0.24% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Svelte** 
 
 ```text
-Svelte                   19 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.92 % 
-TypeScript               14 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
-Python                   13 repos            ███░░░░░░░░░░░░░░░░░░░░░░   12.26 % 
-Rust                     11 repos            ███░░░░░░░░░░░░░░░░░░░░░░   10.38 % 
-JavaScript               4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
+Svelte                   19 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.76 % 
+TypeScript               15 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
+Python                   13 repos            ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
+Rust                     11 repos            ███░░░░░░░░░░░░░░░░░░░░░░   10.28 % 
+JavaScript               4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 % 
 ```
 
 
@@ -149,7 +152,7 @@ JavaScript               4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/hayd1n/hayd1n/main/assets/bar_graph.png)
 
 
- Last Updated on 31/12/2026 03:24:53 UTC
+ Last Updated on 01/01/2027 03:31:41 UTC
 <!--END_SECTION:waka-->
 
 ![](https://komarev.com/ghpvc/?username=CRT-HAO&style=flat-square)
